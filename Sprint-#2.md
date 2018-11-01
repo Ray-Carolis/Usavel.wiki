@@ -1,4 +1,4 @@
-# Sprint 2 
+# Sprint 2 (18/10 até 25/10)
 
 ## A Laiza com a ajuda da Raysa fez o protótipo de baixa fidelidade;
 ##  Vinicius fez o média fidelidade no mocups;
