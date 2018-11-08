@@ -1,0 +1,1 @@
+# Esta semana iniciou-se o processo de estruturação do código para o aplicativo por meio de linguagem HTML, HTML5, CSS, CSS3 e JavaScript.
